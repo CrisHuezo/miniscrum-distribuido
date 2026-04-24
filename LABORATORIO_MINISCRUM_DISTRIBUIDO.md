@@ -1010,7 +1010,7 @@ http://localhost:3000
 Prueba:
 
 1. Crear una tarea.
-2. Escribir horas estimadas.
+2. Escribir horas estimadas.v
 3. Presionar "Predecir puntos".
 4. Guardar tarea.
 5. Ver la tarea en la lista.

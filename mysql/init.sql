@@ -10,3 +10,4 @@ CREATE TABLE IF NOT EXISTS tasks (
   scrum_points INT NOT NULL,
   status ENUM('Pendiente', 'En proceso', 'Terminada') DEFAULT 'Pendiente',
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
