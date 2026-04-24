@@ -2,7 +2,7 @@ services:
   gateway:
     build: ./gateway
     expose:
-      - "3000"
+    - "3000"
     environment:
       PORT: 3000
       PHP_API_URL: http://php-api
